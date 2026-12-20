@@ -1,0 +1,1 @@
+{"orders":[{"id":1,"delivery":{"date":"2026-12-20","route":"A"},"paid":true},{"id":2,"delivery":{"date":"2026-12-21","route":"B"},"paid":false}],"cursor":null}

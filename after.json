@@ -1,0 +1,1 @@
+{"orders":[{"id":"ord_1","delivery":{"date":"2026-12-20"},"region":"EU","paid":true},{"id":"ord_2","delivery":{"date":null},"region":"US"}],"cursor":null}
