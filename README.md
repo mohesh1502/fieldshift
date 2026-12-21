@@ -1,5 +1,13 @@
 # Fieldshift
 
+Compare two JSON responses and see where fields or observed types changed.
+
+![CI](https://img.shields.io/github/actions/workflow/status/mohesh1502/fieldshift/verify.yml?branch=main) ![License](https://img.shields.io/github/license/mohesh1502/fieldshift) ![Release](https://img.shields.io/github/v/release/mohesh1502/fieldshift)
+
+![Fieldshift offline report using synthetic data](preview.png)
+
+## Quickstart
+
 Compare two JSON API responses before rolling out a change. Get a machine-readable diff for CI and an interactive HTML report you can open offline. Python 3.10+ on Linux. No runtime packages.
 
     python3 fieldshift.py before.json after.json --html report.html --fail-on never
