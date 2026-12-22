@@ -1,0 +1,61 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';img-src data:;style-src 'sha256-8+WyTvQi73QGTfxAxnadsqzvuE3JK6NMvheblS7LPU4=';script-src 'sha256-ZDKpCLnyQCp4cZ3iqBqhelemekgEATIEWGlJ2svOpnk=';base-uri 'none';form-action 'none';object-src 'none'">
+<title>Fieldshift · Response comparison</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#19223c;background:#f5f6fa;font:16px/1.5 system-ui}
+main,header{max-width:1100px;padding:0 5%;margin:auto}
+header{display:flex;gap:10px;align-items:center;padding-top:24px;padding-bottom:24px;border-bottom:1px solid #ced2df}
+header b{font-size:20px;letter-spacing:-.7px}header span{margin-left:auto;color:#505a77;font-size:13px}
+i{background:#4039b0;color:white;font:700 20px monospace;padding:6px 9px;border-radius:10px}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.05;letter-spacing:-.05em;margin:34px 0 12px}p{max-width:72ch;color:#4b5671}
+form,nav{display:flex;flex-wrap:wrap;align-items:end;gap:12px;margin:24px 0}
+label{display:grid;gap:6px;font-weight:600;font-size:14px;min-width:0}label:first-child{flex:1 1 260px}
+input,select,button{border:1px solid #66708a;border-radius:9px;background:white;padding:10px 14px;color:inherit;font:inherit;min-width:0}
+button{cursor:pointer;background:#39349c;color:white;border-color:#39349c;font-weight:600;font-size:14px}button:disabled{cursor:default;background:#edf0f7;color:#636c82;border-color:#ccd0dc}
+:focus-visible{outline:3px solid #b04e20;outline-offset:3px}
+article{border:1px solid #d7dce9;border-radius:12px;background:white;padding:18px 22px;margin:10px 0;display:grid;grid-template-columns:minmax(0,1.6fr) repeat(2,minmax(0,1fr));gap:16px}
+code{display:block;overflow-wrap:anywhere;color:#272063;font:bold 15px/1.5 monospace}
+small{font:bold 11px monospace;color:#596783;text-transform:uppercase;letter-spacing:1px;display:block;margin-bottom:6px}
+strong{display:inline-block;border-radius:6px;padding:3px 8px;font-size:12px;background:#ffe8da;color:#87371b;margin:8px 6px 0 0}
+strong.added,strong.consistent{background:#d8f2ed;color:#07554b}
+output{font-weight:700}nav{align-items:center;margin-bottom:52px}
+@media(max-width:700px){article{grid-template-columns:repeat(2,minmax(0,1fr));font-size:14px;padding:16px}article div:first-child{grid-column:1/-1}header span{font-size:11px}form{gap:8px}}
+</style><link rel="icon" href="data:,"></head><body><header><i aria-hidden="true">{↗}</i><b>Fieldshift</b><span>Synthetic orders · Offline comparison</span></header>
+<main><h1>What changed?</h1><p>Observed paths across two samples. Counts show how often a key appears among its object parents. An empty array gives no evidence about its items.</p>
+<form><label>Find a path<input id="query" type="search" placeholder="Search keys…"></label><label>Change<select id="filter"><option value="">All changes</option><option>absent</option><option>types</option><option>partial</option><option>added</option><option>consistent</option></select></label><button type="reset">Reset</button></form>
+<output tabindex="-1" aria-live="polite"></output><section aria-label="Observed differences"></section>
+<nav aria-label="Pages"><button type="button" id="prev">Previous</button><span id="page"></span><button type="button" id="next">Next</button></nav>
+</main><div id="data" hidden>[{&quot;path&quot;: &quot;$[\&quot;orders\&quot;][*][\&quot;delivery\&quot;][\&quot;date\&quot;]&quot;, &quot;before&quot;: {&quot;kinds&quot;: [&quot;string&quot;], &quot;present&quot;: 2, &quot;total&quot;: 2}, &quot;after&quot;: {&quot;kinds&quot;: [&quot;null&quot;, &quot;string&quot;], &quot;present&quot;: 2, &quot;total&quot;: 2}, &quot;changes&quot;: [&quot;types&quot;]}, {&quot;path&quot;: &quot;$[\&quot;orders\&quot;][*][\&quot;delivery\&quot;][\&quot;route\&quot;]&quot;, &quot;before&quot;: {&quot;kinds&quot;: [&quot;string&quot;], &quot;present&quot;: 2, &quot;total&quot;: 2}, &quot;after&quot;: null, &quot;changes&quot;: [&quot;absent&quot;]}, {&quot;path&quot;: &quot;$[\&quot;orders\&quot;][*][\&quot;id\&quot;]&quot;, &quot;before&quot;: {&quot;kinds&quot;: [&quot;number&quot;], &quot;present&quot;: 2, &quot;total&quot;: 2}, &quot;after&quot;: {&quot;kinds&quot;: [&quot;string&quot;], &quot;present&quot;: 2, &quot;total&quot;: 2}, &quot;changes&quot;: [&quot;types&quot;]}, {&quot;path&quot;: &quot;$[\&quot;orders\&quot;][*][\&quot;paid\&quot;]&quot;, &quot;before&quot;: {&quot;kinds&quot;: [&quot;boolean&quot;], &quot;present&quot;: 2, &quot;total&quot;: 2}, &quot;after&quot;: {&quot;kinds&quot;: [&quot;boolean&quot;], &quot;present&quot;: 1, &quot;total&quot;: 2}, &quot;changes&quot;: [&quot;partial&quot;]}, {&quot;path&quot;: &quot;$[\&quot;orders\&quot;][*][\&quot;region\&quot;]&quot;, &quot;before&quot;: null, &quot;after&quot;: {&quot;kinds&quot;: [&quot;string&quot;], &quot;present&quot;: 2, &quot;total&quot;: 2}, &quot;changes&quot;: [&quot;added&quot;]}]</div>
+<script>
+'use strict';
+const pick=s=>document.querySelector(s), all=JSON.parse(pick('#data').textContent);
+const add=(box,tag,text='')=>{const e=document.createElement(tag);e.textContent=text;box.append(e);return e};
+let page=0;
+function render(){
+ const key=pick('#query').value.toLowerCase(),kind=pick('#filter').value;
+ const rows=all.filter(r=>r.path.toLowerCase().includes(key)&&(!kind||r.changes.includes(kind)));
+ const max=Math.max(1,Math.ceil(rows.length/20));
+ page=Math.max(0,Math.min(page,max-1));
+ pick('output').textContent=all.length?(rows.length?rows.length+' of '+all.length+(all.length===1?' changed path':' changed paths'):'No matching paths'):'No observed changes';
+ const box=pick('section');box.replaceChildren();
+ for(const row of rows.slice(page*20,page*20+20)){
+  const card=add(box,'article'),name=add(card,'div');
+  add(name,'code',row.path);
+  for(const change of row.changes)add(name,'strong',change).className=change;
+  for(const side of ['before','after']){
+   const cell=add(card,'div'),info=row[side];
+   add(cell,'small',side);
+   cell.append(info?info.kinds.join(' / '):'Not observed');
+   if(info)add(cell,'div',info.present+' of '+info.total);
+  }
+ }
+ pick('#prev').disabled=page===0;pick('#next').disabled=page===max-1;
+ pick('#page').textContent=(page+1)+' / '+max;
+}
+pick('form').onsubmit=e=>e.preventDefault();
+pick('form').onchange=pick('form').oninput=()=>{page=0;render()};
+pick('form').onreset=e=>{e.preventDefault();pick('#query').value='';pick('#filter').value='';page=0;render()};
+for(const [id,delta] of [['#prev',-1],['#next',1]])pick(id).onclick=()=>{page+=delta;render();pick('output').focus();pick('output').scrollIntoView()};
+render();
+</script></body></html>
